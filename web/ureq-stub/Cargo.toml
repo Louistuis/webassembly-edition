@@ -2,7 +2,7 @@
 name = "horizon-web-ureq"
 version = "0.1.0"
 edition = "2024"
-license = "MIT"
+license-file = "../../LICENSE"
 description = "The browser build's stand-in for ureq: the page makes no blocking HTTP calls, so every request fails as a transport error"
 publish = false
 

@@ -2,7 +2,7 @@
 name = "horizon-hdr"
 version = "0.1.0"
 edition.workspace = true
-license.workspace = true
+license-file = "../../LICENSE"
 rust-version = "1.85"
 description = "HDR metadata for the swapchain: the Vulkan calls the crates that forbid unsafe code can't make"
 

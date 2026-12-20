@@ -77,4 +77,9 @@ headless (`web/test/`), away from a small machine's GPU.
 - Fonts: Pixelify Sans and Comic Neue (SIL Open Font License); third-party code in
   [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
-MIT licensed, see [LICENSE](LICENSE).
+## License
+
+Louis's original browser port and other WASM Edition changes use
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Horizon remains MIT licensed, including
+the original portions of files modified for this edition. The [license file](LICENSE)
+includes the full Horizon notice. The upstream baseline is commit `0e2da06`.
